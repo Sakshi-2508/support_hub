@@ -1,0 +1,25 @@
+name: support_hub
+description: An AI-inspired support center for Flutter apps with FAQs, bug reports, feedback, feature requests, and contact support.
+version: 1.0.0
+
+homepage: https://github.com/Sakshi-2508/support_hub
+repository: https://github.com/Sakshi-2508/support_hub
+issue_tracker: https://github.com/Sakshi-2508/support_hub/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
