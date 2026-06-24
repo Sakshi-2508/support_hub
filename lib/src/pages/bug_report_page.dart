@@ -84,7 +84,7 @@ class _BugReportPageState extends State<BugReportPage> {
                   borderRadius: BorderRadius.circular(18),
                 ),
                 child: DropdownButtonFormField<String>(
-                  value: selectedPriority,
+                  initialValue: selectedPriority,
                   decoration: const InputDecoration(
                     labelText: 'Priority',
                     border: InputBorder.none,

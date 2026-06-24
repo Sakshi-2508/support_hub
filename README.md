@@ -24,8 +24,6 @@ Support Hub provides a clean, ready-to-use support experience with minimal setup
 
 ### Support Hub Demo
 
-> Add your GIF or screenshots here
-
 <p>
   <img src="assets/video/Support_Hub.gif" width="280"/>
 </p>
@@ -39,7 +37,7 @@ Add the dependency:
 
 ```yaml
 dependencies:
-  support_hub: ^1.0.0
+  support_hub: ^1.0.1
 ```
 
 Run:
